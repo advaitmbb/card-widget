@@ -299,6 +299,29 @@
 "transferable": "yes",
 "link_type": "public",
 "review_url": ""
+},
+"cff": {
+"card_id": "cff",
+"card_name": "Chase Freedom Flex®",
+"card_issuer": "Chase",
+"points_program": "Chase Ultimate Rewards",
+"card_image_url": "https://milesbeyondborders.com/wp-content/uploads/2026/12/B21E6F5B-50C6-49E5-9C1D-752B5E6212D6-photo-3ADC6484-A9DB-47E8-9D36-125FC8B1522E.jpg",
+"welcome_offer": "$200 bonus",
+"bonus_condition": "$500 spend in first 3 months",
+"welcome_offer_status": "Standard",
+"annual_fee": "$0",
+"earnings_summary": "5% rotating quarterly categories | 5% Chase Travel | 3% dining and drugstores | 1% everywhere else",
+"highlighted_features": "5% Quarterly Rotating Categories | 3% Dining & Drug Stores | No Foreign Transaction Fees | No Annual Fee",
+"affiliate_link": "https://milesbeyondborders.com/cff",
+"advait_quick_take": "The no-annual-fee category earner from Chase, and the rotating 5% categories pair perfectly with a Sapphire card to turn rewards into transferable travel points.",
+"link": "<div data-mbb-card=\"cff\"></div>",
+"show_on_card_page": "yes",
+"sort_order": "",
+"card_type": "Personal",
+"cpp": "1",
+"transferable": "no",
+"link_type": "affiliate",
+"review_url": ""
 }
 }
 }
